@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <meta name="description" content="A romantic and interactive Valentine's Day proposal.">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <div class="heart-background" id="heart-bg"></div>
+
+        <div class="container" id="main-container">
+            <div class="card" id="question-card">
+                <div class="image-container">
+                    <div class="image-collage">
+                        <img src="./sulemanimage1.jpeg" alt="Memory 1" class="collage-img collage-img-1">
+                        <img src="./sulemanimage2.jpeg" alt="Memory 2" class="collage-img collage-img-2">
+                        <img src="./sulemanimage3.jpeg" alt="Memory 3" class="collage-img collage-img-3">
+                    </div>
+                </div>
+                <h1 id="question-text">Will you be my Valentine? 🌹</h1>
+                <div class="button-group">
+                    <button id="yes-btn" class="btn btn-yes">Yes! ❤️</button>
+                    <button id="no-btn" class="btn btn-no">No 💔</button>
+                </div>
+            </div>
+
+            <div class="card hidden" id="success-card">
+                <div class="image-container">
+                    <img src="./romantic_kiss.png" alt="Romantic Kiss" id="success-image">
+                </div>
+                <h1 id="success-text">Yay! I love you!! 💖✨</h1>
+                <div class="confetti-container" id="confetti"></div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
